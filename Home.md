@@ -26,6 +26,7 @@ vlc rtsp://admin:admin123456@ipcam1:8554/profile1
 
 this uses less bandwidth and gives a more stable output. 
 
+![Here be penguins](images/Penguins.png)
 [Penguins](images/Penguins.png)
 
  telnet IP_CAM_address
