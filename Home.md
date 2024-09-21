@@ -172,3 +172,14 @@ noodles?!
 `[user@ /app/sysinfo]#`
 
 
+
+
+[/app]# ./myinfo.sh http_port
+80
+[/app]# ./myinfo.sh https_port
+443
+[/app]# ./myinfo.sh onvif_port
+6688
+[/app]# ./myinfo.sh rtsp_port
+8554
+[/app]# 
