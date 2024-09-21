@@ -55,6 +55,9 @@ Pass: admin123456
 Port: 8554 (can depend based on device, try a port scan on yours)
 link: /profile0 (full 720p) or /profile1 (lowres) 
 
+[We have root!!!](root_exploit)
+
+
 `wlan0     Link encap:Ethernet  HWaddr 68:8F:C9:F0:F2:F5  `
           `inet addr:192.168.7.4  Bcast:192.168.7.255  Mask:255.255.255.0`
           `inet6 addr: fe80::6a8f:c9ff:fef0:f2f5/64 Scope:Link`
