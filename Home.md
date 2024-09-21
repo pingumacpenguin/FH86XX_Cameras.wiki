@@ -1,4 +1,7 @@
+
 Welcome to the FH86XX_Cameras wiki!
+
+![Luke... I am your camera father](images/Camera.jpg)
 
 What I have so far. On my test set up I have an internal test Wifi network with subnet 192.168.7.0/24 GW 192.168.7.251
 Camera gets DHCP address 192.168.7.4
