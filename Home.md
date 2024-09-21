@@ -26,7 +26,19 @@ vlc rtsp://admin:admin123456@ipcam1:8554/profile1
 
 this uses less bandwidth and gives a more stable output. 
 
-[Penguins](images/'VLC Screenshot at 2024-09-20 11-45-15.jpg')
+So what do you do if you want to watch this stream on your phone, and you don't want to use the app that comes with your camera?
+
+You could do worse than install RTSP Player by Damian Hoppe from the app store. 
+
+(https://play.google.com/store/apps) 
+
+https://play.google.com/store/apps/details?id=pl.huczeq.rtspplayer&hl=en-US
+
+.. or search the apps for RTSP player, as there are a number of other options, including VLC for Android. 
+
+
+![Here be penguins](images/Penguins.png)
+[Penguins](images/Penguins.png)
 
  telnet IP_CAM_address
 
@@ -160,3 +172,14 @@ noodles?!
 `[user@ /app/sysinfo]#`
 
 
+
+
+[/app]# ./myinfo.sh http_port
+80
+[/app]# ./myinfo.sh https_port
+443
+[/app]# ./myinfo.sh onvif_port
+6688
+[/app]# ./myinfo.sh rtsp_port
+8554
+[/app]# 
