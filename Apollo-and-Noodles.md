@@ -16,3 +16,7 @@ One more task (launched by apollo) which looks worth investigating is
 ```
 
 My suspicion is that this is what does the low heavy lifting in terms of panning and tilting the camera, switching in and out the LEDs,  and so forth. 
+
+
+
+Of course if you actually want to *eat* [Apollo Noodles](https://www.poundland.co.uk/apollo-noodles-bowl-chicken-flavour-85g), you need to get yourself down to Poundland 
