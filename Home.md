@@ -115,7 +115,7 @@ sensor_support=gc2375_mipi
 The annoying startup sounds are played with a utility called playaudio. 
 ```
 Example:
-/app/bin/playaudio /app/res/wav/en/welcome.aac
+/app/abin/playaudio /app/res/wav/en/welcome.aac
 ```
 More sounds are stored in the subfolders of..
 ```
