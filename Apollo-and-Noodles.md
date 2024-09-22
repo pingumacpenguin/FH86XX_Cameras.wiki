@@ -7,3 +7,12 @@ Generally it logs to /dev/null, however if you log in as root, kill apollo and l
 Noodles on the other hand is the streaming server. 
 
 Like apollo, it is possible to kill and relaunch this and watch what is going on. 
+
+
+One more task (launched by apollo) which looks worth investigating is 
+
+```
+/app/abin/dev_ctrl
+```
+
+My suspicion is that this is what does the low heavy lifting in terms of panning and tilting the camera, switching in and out the LEDs,  and so forth. 
