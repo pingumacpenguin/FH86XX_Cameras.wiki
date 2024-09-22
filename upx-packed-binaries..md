@@ -3,7 +3,8 @@ A number (all?) of the binaries are upx packed, presumably to save flash space.
 This means that simply running "strings" over these binaries is not going to be effective, however unpacking the binary first is, so...
 
 Get root on your device.
-tar the contents of the filesystem to the sd card. 
+
+tar the contents of the filesystem to the sd card. Yes, the busybox on the device has tar.
 
 Take the sd card to your pc, and untar the contents to a folder. 
 
