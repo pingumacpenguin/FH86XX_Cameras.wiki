@@ -4,7 +4,7 @@ Apollo launches a bunch of stuff at startup, and then loops and logs activity on
 
 Generally it logs to /dev/null, however if you log in as root, kill apollo and launch it again, you will see its output on the console. 
 
-Noodles on the other hand is the streaming server. 
+Noodles on the other hand does a few things, including launching the streaming server (and providing the bug that lets us get root on the device). It also appears to allow remote upgrading of the camera. I haven't played with that.... yet... What could possibly go wrong ;~)  
 
 Like apollo, it is possible to kill and relaunch this and watch what is going on. 
 
