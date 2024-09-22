@@ -15,7 +15,7 @@ One more task (launched by apollo) which looks worth investigating is
 /app/abin/dev_ctrl
 ```
 
-My suspicion is that this is what does the low heavy lifting in terms of panning and tilting the camera, switching in and out the LEDs,  and so forth. 
+My suspicion is that this is what does the low level heavy lifting in terms of panning and tilting the camera, switching in and out the LEDs,  and so forth. 
 
 
 ![Noodles](https://www.poundland.co.uk/media/catalog/product/1/6/1674217631marketplaceImage.jpg?quality=80&bg-color=255,255,255&fit=bounds&height=&width=&canvas=:)
