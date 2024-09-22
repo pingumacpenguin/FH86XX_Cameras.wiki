@@ -12,8 +12,10 @@ I added an entry to my laptop /etc/hosts
 
 192.168.7.4 ipcam1 
 
-I used the App from Google Apps store initially to set this up, but I suspect with a little work, we can completely eliminate the need
+I used the App from Google Apps store initially to set the camera up, but I suspect with a little work, we can completely eliminate the need
 for the clunky Advert driven app, and control these things entirely locally. 
+
+That is why I thought it would be fun to share my progress. 
 
 Some basics..
 
@@ -64,12 +66,21 @@ Some observations.
 The RTSP utility appears to be called "noodles"
 The control utility is called "apollo"
 
-When my camera calls the mother ship, it speaks to ...
+More noodles and apollo goodness once I have them figured out. 
 
+When my camera calls the mother ship, which id does regularly it speaks to ...
+
+```
 [ObsCloud]
 auth                     = "check-auth.hapseemate.cn:443"                                      
 check                    = "check-auth.hapseemate.cn:443"[/app/userdata/mtd_qn/db/conf]# 
+```
 
+It does push notifications to 
+
+```
+ https://devpush-hapseemate.dayunlinks.cn/icp/mesger.html?did=XXXX-YYYYY-ZZZZZ&dname=&dsname=IPCamera&etype=4&dsIndex=0
+```
 Yours may be different. 
 
 It is running an ARMv6
