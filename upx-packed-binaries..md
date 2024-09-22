@@ -20,6 +20,7 @@ Check the unpacked binary for interesting strings.
 
 For example I now know the camera firmware is aware of the following chip IDs. 
 
+```
 ut_get_chip_id
 FH8830
 FH8630
@@ -57,3 +58,4 @@ FH8858V310
 FH8856V310
 FH8852V310
 FH8810
+```
