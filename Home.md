@@ -85,6 +85,7 @@ Yours may be different.
 
 It is running an ARMv6
 
+```
 [user@ /etc/init.d]# cat /proc/cpuinfo
 processor       : 0
 model name      : ARMv6-compatible processor rev 7 (v6l)
@@ -99,23 +100,30 @@ CPU revision    : 7
 Hardware        : FH8616
 Revision        : 0000
 Serial          : 0000000000000000
+```
+
 
 It can support a number of image sensors.
 
+```
 sensor_support=gc1084_mipi@qnwifi
 sensor_support=gc2053_mipi@qn*1280x720
 sensor_support=gc030a_mipi
 sensor_support=gc2375_mipi
+```
 
 The annoying startup sounds are played with a utility called playaudio. 
-
+```
 Example:
 /app/bin/playaudio /app/res/wav/en/welcome.aac
-
+```
+More sounds are stored in the subfolders of..
+```
 /app/res/wav/
-
+```
 There are quite a few annoying noises to choose from, or you could put your own, on VFAT formatted sd card and play from there.  
 
+```
 [user@ /app/abin]# ls /app/res/wav/
 alarm.aac         en                nm                zh
 burn_success.aac  factesting.aac    vcall_on.aac
@@ -141,3 +149,4 @@ connecting.aac         reset.aac              wifi_connect_fail.aac
 di.aac                 sigerr.aac             wifi_on.aac
 hangup.aac             upgrade.aac
 [user@ /app/abin]# 
+```
