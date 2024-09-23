@@ -1,3 +1,11 @@
+Camera appears to expose some kind of PTZ soap/onbif interface.. see->
+https://github.com/FalkTannhaeuser/python-onvif-zeep
+
+
+More to come as I figure this out. 
+
+Meanwhile, cast your eyes across this and see if you can make sense of it.
+
 Strings from apollo relating to ptz
 ```
 [1;36m[%s, line:%d] WARNING: ptz initing...
