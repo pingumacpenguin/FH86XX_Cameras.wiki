@@ -318,4 +318,4 @@ application/soap+xml
 
 ```
 
-More exploring nexcessary.
+More exploring necessary.
