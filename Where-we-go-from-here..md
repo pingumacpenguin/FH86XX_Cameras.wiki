@@ -4,6 +4,10 @@ We know what architecture the camera uses, so it should be possible to compile s
 
 We know how the flash is laid out, so it should be possible to dump, unpack and repack the flash partitions. 
 
+We know how to tar things to the SD card, and dump the flash partitions there.
+
+We know there is a utility on the camera to flash upgrades. 
+
 We know how to control the White and IR lights. 
 
 We know how to send sound files to the speaker.
