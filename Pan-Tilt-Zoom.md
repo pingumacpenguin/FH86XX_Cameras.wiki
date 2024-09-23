@@ -1,5 +1,7 @@
 Camera appears to expose some kind of PTZ soap/onvif interface.. 
 
+https://www.onvif.org/onvif/specs/srv/ptz/ONVIF-PTZ-Service-Spec.pdf
+
 For an example of the kind of thing I'm talking about, see->
 https://github.com/FalkTannhaeuser/python-onvif-zeep
 
