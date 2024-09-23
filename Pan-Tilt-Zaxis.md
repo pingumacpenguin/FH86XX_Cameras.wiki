@@ -1,4 +1,6 @@
-Camera appears to expose some kind of PTZ soap/onbif interface.. see->
+Camera appears to expose some kind of PTZ soap/onbif interface.. 
+
+For an example of the kind of thing I'm talking about, see->
 https://github.com/FalkTannhaeuser/python-onvif-zeep
 
 
