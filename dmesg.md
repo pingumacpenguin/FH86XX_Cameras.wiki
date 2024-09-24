@@ -1,4 +1,4 @@
-Create the relevant folder on your SD card and you dmesg will be dropped there after a reboot
+Create the relevant folder on your SD card and your camera's dmesg will be dropped there after a reboot
 
 ```
 # mmkdir /mnt/sd/.appcfg
