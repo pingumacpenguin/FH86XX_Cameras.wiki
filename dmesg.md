@@ -401,6 +401,7 @@ telnet back in
 
 Various other factory and debug things use the .appcfg folder on the SD card, for example...
 
+```
 /ipcam1-1$ grep -r '.appcfg' -A3 -B3 *
 app/app_config.sh-
 app/app_config.sh-prodid_dir=${cur_dir}/prodid
@@ -454,3 +455,4 @@ cc_model_id
 /mnt/sd/.debug/%s/app.cfg
 /mnt/sd/factory_test/%s/app.cfg
 [%s, line:%d] INFO: Load debug config file: %s
+```
