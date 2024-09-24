@@ -398,3 +398,59 @@ telnet back in
 [   12.991975] [WLAN] 
 [   12.991994] dhd_iovar: allmulti
 ```
+
+Various other factory and debug things use the .appcfg folder on the SD card, for example...
+
+/ipcam1-1$ grep -r '.appcfg' -A3 -B3 *
+app/app_config.sh-
+app/app_config.sh-prodid_dir=${cur_dir}/prodid
+app/app_config.sh-model_name=$(myinfo.sh img_model)
+app/app_config.sh:sd_app_cfg_dir=/mnt/sd/.appcfg/${model_name}
+app/app_config.sh-sd_app_cfg_file=${sd_app_cfg_dir}/app_key.cfg
+app/app_config.sh-sd_app_cfg_wifi=${sd_app_cfg_dir}/ifcfg.wlan0
+app/app_config.sh-sd_app_cfg_opt=${sd_app_cfg_dir}/opt
+--
+app/start.sh-
+app/start.sh-debug_log()
+app/start.sh-{
+app/start.sh:    sd_app_cfg_dir=/mnt/sd/.appcfg/${model_name}
+app/start.sh-    if [ -f ${sd_app_cfg_dir}/debug_dmesg ] ; then
+app/start.sh-        dmesg > ${sd_app_cfg_dir}/dmesg.log
+app/start.sh-        if [ "$1" = "1" ] ; then
+--
+app/fac_test.sh-    dev_model=$2
+app/fac_test.sh-    img_model=$3
+app/fac_test.sh-    cd /mnt/sd
+app/fac_test.sh:    touch .appcfg/${img_model}/${dev_model}
+app/fac_test.sh:    tar -zcvf ${dev_model}_TFConfig.tar.gz .appcfg/${img_model}
+app/fac_test.sh-    echo "=================tar TF config file success========================"
+app/fac_test.sh-else 
+app/fac_test.sh-    ftpuser=$2
+--
+app/fac_test.sh-        dev_model=$2
+app/fac_test.sh-        img_model=$3
+app/fac_test.sh-        cd /mnt/sd
+app/fac_test.sh:        touch .appcfg/${img_model}/${dev_model}
+app/fac_test.sh:        tar -zcvf ${dev_model}_TFConfig.tar.gz .appcfg/${img_model}
+app/fac_test.sh-        echo "=================tar TF config file success========================"
+app/fac_test.sh-    fi
+app/fac_test.sh-fi
+Binary file app/abin/apollo matches
+grep: tmp/sd/sd.ok: Permission denied
+ipcam1-1$ strings app/abin/apollo matches |grep '.appcfg' -A3 -B3 
+[%s, line:%d] DEBUG: get config item: key: %s, value: %s
+devmodel
+[%s, line:%d] DEBUG: sd status: %d
+/mnt/sd/.appcfg
+/mnt/sd/.appcfg/%s
+%s/app_key.cfg
+[1;31m[%s, line:%d] ERROR: user config file [%s] create failed!
+null
+--
+fps_50hz
+/app/abin/cc_model_id
+cc_model_id
+/mnt/sd/.appcfg/%s/app.cfg
+/mnt/sd/.debug/%s/app.cfg
+/mnt/sd/factory_test/%s/app.cfg
+[%s, line:%d] INFO: Load debug config file: %s
