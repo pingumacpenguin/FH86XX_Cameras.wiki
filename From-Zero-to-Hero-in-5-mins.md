@@ -77,18 +77,18 @@ Permanently set the root password to root (or whatever you chose in the previous
 
 Run this on the camera
 
-echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh
+**echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh**
 
 You can now reboot the camera and you it should re-appear on the network with the new root password. 
 NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access. 
 
 The rtsp multicast stream(s) are on by default, example URL is below. 
 
-rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.
+**rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.**
 
 ONVIF on the other hand is not. 
 
-To switch ONVIF on, you will need the update_env.sh script from this repo. 
+To switch ONVIF on, you will need to run the update_env.sh script from this repo on your PC or laptop.  
 
 Run it as follows. 
 
