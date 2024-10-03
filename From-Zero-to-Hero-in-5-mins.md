@@ -68,7 +68,7 @@ Enter 'help' for a list of built-in commands.
  
 ```
 
-You should be able to login and see the BusyBox shell prompt. 
+You should be able to login and see the BusyBox shell prompt. Next we are going to set up our real WiFi network. 
 
 ```
 vi /app/userdata/ifcfg.wlan0
