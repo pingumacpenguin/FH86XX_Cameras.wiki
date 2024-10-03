@@ -94,7 +94,7 @@ Run vuln.sh or quickroot.sh on your laptop or PC again, but this time on the new
 ```
 telnet to the camera again. 
 
-Permanently set the root password to root (or whatever you chose in the previous step)
+Now we can permanently set the root password to root (or whatever you chose).
 
 Run this on the camera (NOTE: We are echoing user:password to the chpasswd command here. Be careful if you change any other password as stuff may break)
 ```
