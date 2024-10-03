@@ -27,7 +27,7 @@ Once you have an IP on the Camera WiFi.
 
 This will show the router on the camera's subnet.
 
-In my case this is 192.168.55.2 
+In my case this is **192.168.55.1** 
 
 The Router *is* the camera, so this is the IP we are going to attack. 
 
