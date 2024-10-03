@@ -65,7 +65,29 @@ echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/ap
 You can now reboot the camera and you it should re-appear on the network with the new root password. 
 NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to get access. 
 
-The stream is on..
+The stream is on by default, example URL is below. 
 
 rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.
 
+ONVIF on the other hand is not. To switch it on, you will need the update_env.sh script from this repo. 
+
+Run it as follows. 
+
+$ ./update_env.sh ipcam3 1300 onvif=yes
+<WRITEENV_ACK>ok</WRITEENV_ACK>
+$ ./update_env.sh ipcam3 1300 onvif_port=6688
+<WRITEENV_ACK>ok</WRITEENV_ACK>
+$ 
+
+To prove ONVIF is working, connect your onvif client and make a few requests. 
+
+For example if you are using zoneminder it has a test perl script called zmonvif-probe 
+We can use this to check the camera for profiles.. example below. 
+
+$ zmonvif-probe.pl profiles http://ipcam1:6688/onvif/device_service 1.2 admin admin123456
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile0
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile0
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile0
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1
