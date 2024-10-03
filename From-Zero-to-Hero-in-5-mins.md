@@ -47,6 +47,14 @@ This will set the root password to root (or whatever password you called the scr
 
 telnet to the camera
 
+**$ telnet ipcam1**
+**Trying 192.168.55.1...**
+**Connected to 192.168.55.1.**
+**Escape character is '^]'.**
+**(none) login: **
+
+
+
 **vi /app/userdata/ifcfg.wlan0**
 
 Paste in your Actual WiFi credentials based on the example below ... You don't need the comments obviously.  
