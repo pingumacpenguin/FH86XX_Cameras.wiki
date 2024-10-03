@@ -23,7 +23,7 @@ Connect to this SSID (with your alternative wifi card if you have one, but faili
 
 Once you have an IP on the Camera WiFi.
 
-route -n
+**route -n**
 
 This will show the router on the camera's subnet.
 
@@ -39,25 +39,25 @@ or
 
 quickroot.sh
 
-./quickroot.sh check 192.168.55.1
+**./quickroot.sh check 192.168.55.1**
 
 This will set the root password to root (or whatever password you called the script with. cat the script for details). 
 
 telnet to the camera
 
-vi /app/userdata/ifcfg.wlan0
+**vi /app/userdata/ifcfg.wlan0**
 
 Paste in your Actual WiFi credentials based on the example below ... You don't need the comments obviously.  
 
-DHCP=yes
-WIFI_SSID=Wibble                         #{Your SSID Goes Here}
-WIFI_SECURITY=WPA2-PSK                   # ...or whatever is appropriate for your particular WiFi
-WIFI_PSK=Wobble                          #{Your WiFi Password goes here}  #
+**DHCP=yes**
+**WIFI_SSID=Wibble                         #{Your SSID Goes Here}**
+**WIFI_SECURITY=WPA2-PSK                   # ...or whatever is appropriate for your particular WiFi**
+**WIFI_PSK=Wobble                          #{Your WiFi Password goes here}  #**
 
 
 ... Reboot the camera
 
-reboot
+**reboot**
 
 It should join your main wifi. Once it has booted up, set your own wifi back to the main one too. 
 
@@ -67,15 +67,15 @@ Set this as a reservation in the routers DHCP pool.
 
 For example if your camera shows up on 192.168.7.8 then set that as a reservation, then 
 
-Use vuln.sh or quickroot.sh again, but this time on the new IP
+Run vuln.sh or quickroot.sh on your laptop or PC again, but this time on the new IP
 
-./quickroot.sh check 192.168.7.8
+**./quickroot.sh check 192.168.7.8**
 
 telnet to the camera again. 
 
 Permanently set the root password to root (or whatever you chose in the previous step)
 
-Run this on the camera
+Run this on the camera (NOTE: We are echoing user:password to the chpasswd command here. Be careful if you change any other password as stuff may break)
 
 **echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh**
 
@@ -92,24 +92,24 @@ To switch ONVIF on, you will need to run the update_env.sh script from this repo
 
 Run it as follows. 
 
-$ ./update_env.sh ipcam3 1300 onvif=yes
-<WRITEENV_ACK>ok</WRITEENV_ACK>
-$ ./update_env.sh ipcam3 1300 onvif_port=6688
-<WRITEENV_ACK>ok</WRITEENV_ACK>
-$ 
+**$ ./update_env.sh ipcam3 1300 onvif=yes**
+**<WRITEENV_ACK>ok</WRITEENV_ACK>**
+**$ ./update_env.sh ipcam3 1300 onvif_port=6688**
+**<WRITEENV_ACK>ok</WRITEENV_ACK>**
+**$ **
 
 To prove ONVIF is working, connect your onvif client and make a few requests. 
 
 For example if you are using zoneminder it has a test perl script called zmonvif-probe 
 We can use this to check the camera for profiles.. example below. 
 
-$ zmonvif-probe.pl profiles http://ipcam1:6688/onvif/device_service 1.2 admin admin123456
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1
+**$ zmonvif-probe.pl profiles http://ipcam1:6688/onvif/device_service 1.2 admin admin123456**
+**PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile0**
+**PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile0**
+**PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile0**
+**PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1**
+**PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1**
+**PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1**
 
 .. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
 
