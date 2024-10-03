@@ -2,7 +2,9 @@ I am assuming you are running Linux on your PC or laptop for this hack.
 
 If not, you are on probably out of luck since this process relies on running shell scripts from your PC or laptop.  
 
-I'm also assuming you grabbed the shell scripts that are in the main repo, if not, grab them now. 
+I'm also assuming you grabbed the shell scripts that are in the main repo, if not, grab them from the link below now. 
+
+https://github.com/pingumacpenguin/FH86XX_Cameras/tree/main/scripts
 
 This procedure should give you full access to a brand new out of the box camera. 
 
