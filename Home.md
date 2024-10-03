@@ -68,7 +68,7 @@ The control utility is called "apollo"
 
 More noodles and apollo goodness once I have them figured out. 
 
-When my camera calls the mother ship, which id does regularly it speaks to ...
+When my camera calls the mother ship, which it does regularly it speaks to ...
 
 ```
 [ObsCloud]
