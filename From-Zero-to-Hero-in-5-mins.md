@@ -10,7 +10,7 @@ This procedure should give you full access to a brand new out of the box camera.
 
 (or one that you have booted with the reset button pressed for 20 seconds to set it to defaults). 
 
-The whole process should only take a few minutes from removing the shrink wrap to pwning the camera, and without needing to install the camera APP from some dodgy vendor, or send them your email address, or purchase their expensive "cloud storage" option. 
+The whole process should only take a few minutes from removing the shrink wrap to pwning the camera, and all without needing to install the camera APP from some dodgy vendor, or send them your email address, or purchase their expensive "cloud storage" option. 
 
 Proceed as follows:- 
 
