@@ -13,9 +13,11 @@ Plug in the USB lead to a suitable USB adapter or a spare USB port on your lapto
 
 Boot the camera
 
-Wait for the second irritating load message. 
+Wait for the second irritating startup message from the overly loud camera speaker. 
 
-Find cameara network. It will have sone random SSID. 
+Find cameara AP network. It will have sone random SSID based on its serial number
+
+For example CFETA-101444-TFXBZ
 
 Connect to this SSID (with your alternative wifi card if you have one, but failing that just disconnect from your main WiFi and join the camera SSID) 
 
@@ -24,18 +26,21 @@ Once you have an IP on the Camera WiFi.
 route -n
 
 This will show the router on the camera's subnet
-In my case this is 192.168.55.2
+In my case this is 192.168.55.2 
+The Router is the camera, so this is the IP we are going to attack. 
 
-
+From the repo, grab the shell scripts, and use ...
 use vuln.sh or quickroot.sh
 
 ./quickroot.sh check 192.168.55.1
+
+This will set the root password to root (or whatever password you called the script with. cat the script for details). 
 
 telnet to the camera
 
 vi /app/userdata/ifcfg.wlan0
 
-Paste in your Actual WiFi credentials based on the example below ... 
+Paste in your Actual WiFi credentials based on the example below ... You don't need the comments obviously.  
 
 DHCP=yes
 WIFI_SSID=Wibble                         #{Your SSID Goes Here}
@@ -47,10 +52,13 @@ WIFI_PSK=Wobble                          #{Your WiFi Password goes here}  #
 
 reboot
 
-Find the new camera's IP from your router's DHCP 
+It should join your main wifi. Once it has booted up, set your own wifi back to the main one too. 
+
+
+Find the new camera's IP from your router's DHCP pool, unless you have an easier way to figure this out.  
 Set this as a reservation in the routers DHCP pool.
 
-For example if your camera shows up on 192.168.7.8 then 
+For example if your camera shows up on 192.168.7.8 then set that as a reservation, then 
 
 Use vuln.sh or quickroot.sh again, but this time on the new IP
 
@@ -58,18 +66,22 @@ Use vuln.sh or quickroot.sh again, but this time on the new IP
 
 telnet to the camera again. 
 
-Permenantly set the root password to root (or whatever you chose in the previous step)
+Permanently set the root password to root (or whatever you chose in the previous step)
+
+Run this on the camera
 
 echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh
 
 You can now reboot the camera and you it should re-appear on the network with the new root password. 
-NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to get access. 
+NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access. 
 
-The stream is on by default, example URL is below. 
+The rtsp multicast stream(s) are on by default, example URL is below. 
 
 rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.
 
-ONVIF on the other hand is not. To switch it on, you will need the update_env.sh script from this repo. 
+ONVIF on the other hand is not. 
+
+To switch ONVIF on, you will need the update_env.sh script from this repo. 
 
 Run it as follows. 
 
@@ -91,3 +103,7 @@ PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.4
 PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1
 PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1
 PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1
+
+.. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
+
+NOTE: It still attempts to ping some random Chinese ips, which it uses as a keepalive, and it may do other nefarious things, but you can poison its DNS to keep this kind of nonsense under control. I leave this as an exercise for the future. Message me if you have any clever ideas about this. 
