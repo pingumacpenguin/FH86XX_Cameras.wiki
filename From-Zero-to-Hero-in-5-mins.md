@@ -17,7 +17,7 @@ Boot the camera
 
 Wait for the second irritating startup message from the overly loud camera speaker. 
 
-Find cameara AP network. It will have sone random SSID based on its serial number
+Find cameara AP network. It will have sone random SSID based on its serial number. It is completely open, no password. 
 
 For example **CFETA-101444-TFXBZ**
 
