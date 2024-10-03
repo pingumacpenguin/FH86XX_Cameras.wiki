@@ -32,7 +32,12 @@ In my case this is 192.168.55.2
 The Router *is* the camera, so this is the IP we are going to attack. 
 
 From the repo, grab the shell scripts, and use ...
-use vuln.sh or quickroot.sh
+
+use_vuln.sh 
+
+or 
+
+quickroot.sh
 
 ./quickroot.sh check 192.168.55.1
 
