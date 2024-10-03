@@ -114,9 +114,9 @@ To switch ONVIF on, you will need to run the update_env.sh script from this repo
 
 Run it as follows. 
 ```
-./update_env.sh ipcam3 1300 onvif=yes
+./update_env.sh 192.168.7.8 1300 onvif=yes
 <WRITEENV_ACK>ok</WRITEENV_ACK>
-./update_env.sh ipcam3 1300 onvif_port=6688
+./update_env.sh 192.168.7.8 1300 onvif_port=6688
 <WRITEENV_ACK>ok</WRITEENV_ACK>
 ```
 To prove ONVIF is working, connect your onvif client and make a few requests. 
@@ -124,14 +124,14 @@ To prove ONVIF is working, connect your onvif client and make a few requests.
 For example if you are using zoneminder it has a test perl script called zmonvif-probe 
 We can use this to check the camera for profiles.. example below. 
 ```
- zmonvif-probe.pl profiles http://ipcam1:6688/onvif/device_service 1.2 admin admin123456
+ zmonvif-probe.pl profiles http://192.168.7.8:6688/onvif/device_service 1.2 admin admin123456
 
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile0
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1
-PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.8:8554/profile0
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.8:8554/profile0
+PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Multicast, rtsp://192.168.7.8:8554/profile0
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.8:8554/profile1
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.8:8554/profile1
+PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.8:8554/profile1
 ```
 .. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
 
