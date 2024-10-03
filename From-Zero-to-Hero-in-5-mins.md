@@ -17,7 +17,7 @@ Boot the camera
 
 Wait for the second irritating startup message from the overly loud camera speaker. 
 
-Find cameara AP network. It will have sone random SSID based on its serial number. It is completely open, no password. 
+Find camera AP network. It will have sone random SSID based on its serial number. It is completely open, no password. 
 
 For example **CFETA-101444-TFXBZ**
 
@@ -52,10 +52,18 @@ $ telnet 192.168.55.1
 Trying 192.168.55.1...
 Connected to 192.168.55.1.
 Escape character is '^]'.
-(none) login: 
+(none) login: root
+Password: 
+
+
+BusyBox v1.26.2 (2023-08-17 14:38:28 CST) built-in shell (ash)
+Enter 'help' for a list of built-in commands.
+
+[/app]# 
+ 
 ```
 
-
+You should be able to login and see the BusyBox shell prompt. 
 
 ```
 vi /app/userdata/ifcfg.wlan0
