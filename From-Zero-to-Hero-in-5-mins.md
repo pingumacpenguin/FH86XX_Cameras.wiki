@@ -9,9 +9,9 @@ This procedure should give you full access to a brand new out of the box camera.
 
 The whole process should only take a few minutes from removing the shrink wrap to pwning the camera
 
-Remove camera from box and plug in usb lead. 
+Remove camera from box and plug in usb lead to the camera. 
 
-Plug in the USB lead to a suitable USB adapter or a spare USB port on your laptop.
+Plug in the other end of the USB lead to a suitable USB adapter or a spare USB port on your laptop.
 
 Boot the camera
 
