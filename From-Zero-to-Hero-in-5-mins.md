@@ -26,7 +26,7 @@ Find camera AP network. It will have sone random SSID based on its serial number
 
 For example **CFETA-101444-TFXBZ**
 
-Connect to this SSID from your laptop or PC(with your alternative wifi card if you have one, but failing that just disconnect from your main WiFi and join the camera SSID) 
+Connect to this SSID from your laptop or PC (with your alternative wifi card if you have one, but failing that just disconnect from your main WiFi and join the camera SSID) 
 
 Once you have an IP on the Camera WiFi.
 ```
