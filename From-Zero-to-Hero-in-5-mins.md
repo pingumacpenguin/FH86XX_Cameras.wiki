@@ -50,7 +50,7 @@ quickroot.sh
 ```
 This will set the root password to root (or whatever password you called the script with. cat the script for details). 
 
-telnet to the camera
+telnet to the camera as user root, with the aforementioned password. 
 
 ```
 $ telnet 192.168.55.1
