@@ -24,9 +24,9 @@ For example CFETA-101444-TFXBZ
 Connect to this SSID (with your alternative wifi card if you have one, but failing that just disconnect from your main WiFi and join the camera SSID) 
 
 Once you have an IP on the Camera WiFi.
-
+```
 **route -n**
-
+```
 This will show the router on the camera's subnet.
 
 In my case this is **192.168.55.1** 
@@ -40,9 +40,9 @@ use_vuln.sh
 or 
 
 quickroot.sh
-
+```
 **./quickroot.sh check 192.168.55.1**
-
+```
 This will set the root password to root (or whatever password you called the script with. cat the script for details). 
 
 telnet to the camera
@@ -57,9 +57,9 @@ Escape character is '^]'.
 
 
 
-
+```
 **vi /app/userdata/ifcfg.wlan0**
-
+```
 Paste in your Actual WiFi credentials based on the example below ... You don't need the comments obviously.  
 
 **DHCP=yes**
@@ -69,9 +69,9 @@ Paste in your Actual WiFi credentials based on the example below ... You don't n
 
 
 ... Reboot the camera
-
+```
 **reboot**
-
+```
 It should join your main wifi. Once it has booted up, set your own wifi back to the main one too. 
 
 
@@ -81,41 +81,41 @@ Set this as a reservation in the routers DHCP pool.
 For example if your camera shows up on 192.168.7.8 then set that as a reservation, then 
 
 Run vuln.sh or quickroot.sh on your laptop or PC again, but this time on the new IP
-
+```
 **./quickroot.sh check 192.168.7.8**
-
+```
 telnet to the camera again. 
 
 Permanently set the root password to root (or whatever you chose in the previous step)
 
 Run this on the camera (NOTE: We are echoing user:password to the chpasswd command here. Be careful if you change any other password as stuff may break)
-
+```
 **echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh**
-
+```
 You can now reboot the camera and you it should re-appear on the network with the new root password. 
 NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access. 
 
 The rtsp multicast stream(s) are on by default, example URL is below. 
-
+```
 **rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.**
-
+```
 ONVIF on the other hand is not. 
 
 To switch ONVIF on, you will need to run the update_env.sh script from this repo on your PC or laptop.  
 
 Run it as follows. 
-
+```
 **$ ./update_env.sh ipcam3 1300 onvif=yes**
 **<WRITEENV_ACK>ok</WRITEENV_ACK>**
 **$ ./update_env.sh ipcam3 1300 onvif_port=6688**
 **<WRITEENV_ACK>ok</WRITEENV_ACK>**
 **$ **
-
+```
 To prove ONVIF is working, connect your onvif client and make a few requests. 
 
 For example if you are using zoneminder it has a test perl script called zmonvif-probe 
 We can use this to check the camera for profiles.. example below. 
-
+```
 **$ zmonvif-probe.pl profiles http://ipcam1:6688/onvif/device_service 1.2 admin admin123456**
 **PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile0**
 **PROFILE_000, PROFILE_000, H264, 1280, 720, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile0**
@@ -123,7 +123,7 @@ We can use this to check the camera for profiles.. example below.
 **PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Unicast, rtsp://192.168.7.4:8554/profile1**
 **PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-multicast, rtsp://192.168.7.4:8554/profile1**
 **PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.4:8554/profile1**
-
+```
 .. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
 
 NOTE: It still attempts to ping some random Chinese ips, which it uses as a keepalive, and it may do other nefarious things, but you can poison its DNS to keep this kind of nonsense under control. I leave this as an exercise for the future. Message me if you have any clever ideas about this. 
