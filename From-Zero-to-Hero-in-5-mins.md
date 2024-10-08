@@ -146,11 +146,9 @@ NOTE: It still attempts to ping some random Chinese ips, which it uses as a keep
 The apollo binary tries to speak to these hosts.
 
 ```
-upgrade.hapsee.cn
+devpush-hapseemate.dayunlinks.cn
 upgrade.hapsee.cn
 user.hapseemate.cn
-user.hapseemate.cn
-devpush-hapseemate.dayunlinks.cn
-devpush-hapseemate.dayunlinks.cn
 wechat.hapseemate.cn
+
 ```
