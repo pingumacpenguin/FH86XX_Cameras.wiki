@@ -142,3 +142,15 @@ PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.8:
 .. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
 
 NOTE: It still attempts to ping some random Chinese ips, which it uses as a keepalive, and it may do other nefarious things, but you can poison its DNS to keep this kind of nonsense under control. I leave this as an exercise for the future. Message me if you have any clever ideas about this. 
+
+The apollo binary tries to speak to these hosts.
+
+```
+upgrade.hapsee.cn
+upgrade.hapsee.cn
+user.hapseemate.cn
+user.hapseemate.cn
+devpush-hapseemate.dayunlinks.cn
+devpush-hapseemate.dayunlinks.cn
+wechat.hapseemate.cn
+```
