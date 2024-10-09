@@ -160,13 +160,15 @@ hangup.aac             upgrade.aac
 
 Main PCB 
 
-Note: if your camera has a different layout but the same SOC, or some other related Fullhan SOC, the above tricks may work. 
+Note1: if your camera has a different layout but the same SOC, or some other related Fullhan SOC, the above tricks may work. 
 
 However if the board has some other SOC, you may be out of luck. 
 
-Note: There is an unpopulated header with pins marked R T and G. 
+Note2: There is an unpopulated header with pins marked R T and G. 
 
 This is almost certainly a UART, however I haven't tried attaching anything to this, yet. 
+
+Note3: The WiFi PCB connects to a small stick on internal antenna. The two external antennae are fake. 
 
 ![PCB and Motors](images/MainPCBCloseupMotors1.jpg)
 
