@@ -89,7 +89,7 @@ Enter 'help' for a list of built-in commands.
 
 You should be able to login and see the BusyBox shell prompt. Next we are going to set up our real WiFi network. 
 
-First run ifconfig and take a note of the mac address for wlan0
+First run ifconfig **on the camera** and take a note of the mac address for wlan0
 
 ```
 [/app]# ifconfig
