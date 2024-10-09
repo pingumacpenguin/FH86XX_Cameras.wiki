@@ -89,6 +89,34 @@ Enter 'help' for a list of built-in commands.
 
 You should be able to login and see the BusyBox shell prompt. Next we are going to set up our real WiFi network. 
 
+First run ifconfig and take a note of the mac address for wlan0
+
+```
+[/app]# ifconfig
+lo        Link encap:Local Loopback  
+          inet addr:127.0.0.1  Mask:255.0.0.0
+          inet6 addr: ::1/128 Scope:Host
+          UP LOOPBACK RUNNING  MTU:65536  Metric:1
+          RX packets:0 errors:0 dropped:0 overruns:0 frame:0
+          TX packets:0 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1 
+          RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
+
+wlan0     Link encap:Ethernet  HWaddr 68:8F:C9:F0:F2:FF  
+          inet addr:192.168.7.4  Bcast:192.168.7.255  Mask:255.255.255.0
+          inet6 addr: fdc0:eea2:f5b8:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
+          inet6 addr: fdd7:fbbf:f96c:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
+          inet6 addr: fdd5:73a0:5a83:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
+          inet6 addr: fe80::6a8f:c9ff:fef0:f2f5/64 Scope:Link
+          UP BROADCAST RUNNING MULTICAST  MTU:1500  Metric:1
+          RX packets:67142 errors:0 dropped:16 overruns:0 frame:0
+          TX packets:126259 errors:0 dropped:0 overruns:0 carrier:0
+          collisions:0 txqueuelen:1000 
+          RX bytes:5154800 (4.9 MiB)  TX bytes:9546879 (9.1 MiB)
+```
+
+
+
 ```
 vi /app/userdata/ifcfg.wlan0
 ```
@@ -107,7 +135,7 @@ reboot
 It should join your main wifi. Once it has booted up, set your own wifi back to the main one too. 
 
 
-Find the new camera's IP from your router's DHCP pool, unless you have an easier way to figure this out.  
+Find the new camera's mac address and IP from your router's DHCP pool, unless you have an easier way to figure this out.  
 Set this as a reservation in the routers DHCP pool.
 
 For example if your camera shows up on 192.168.7.8 then set that as a reservation, then 
