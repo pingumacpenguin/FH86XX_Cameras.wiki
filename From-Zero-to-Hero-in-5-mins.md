@@ -131,7 +131,7 @@ Run it as follows.
 ```
 To prove ONVIF is working, connect your onvif client and make a few requests. 
 
-For example if you are using zoneminder it has a test perl script called zmonvif-probe 
+For example if you are using [ZoneMinder](https://zoneminder.com/) it has a test perl script called zmonvif-probe 
 We can use this to check the camera for profiles.. example below. 
 ```
  zmonvif-probe.pl profiles http://192.168.7.8:6688/onvif/device_service 1.2 admin admin123456
