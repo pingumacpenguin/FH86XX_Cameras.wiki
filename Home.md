@@ -156,3 +156,8 @@ di.aac                 sigerr.aac             wifi_on.aac
 hangup.aac             upgrade.aac
 [user@ /app/abin]# 
 ```
+![Main PCB](images/MainPCBCloseup1.jpg)
+
+![PCB and Motors](images/MainPCBCloseupMotors1.jpg)
+
+![PCB Side view](images/MainPCBSideView1.jpg)
