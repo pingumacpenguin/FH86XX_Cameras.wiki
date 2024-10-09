@@ -12,10 +12,8 @@ I added an entry to my laptop /etc/hosts
 
 192.168.7.4 ipcam1 
 
-I used the App from Google Apps store initially to set the camera up, but I suspect with a little work, we can completely eliminate the need
-for the clunky Advert driven app, and control these things entirely locally. 
-
-That is why I thought it would be fun to share my progress. 
+I originally used the App from Google Apps store initially to set the camera up, but with a little work, we can completely eliminate the need
+for the clunky Advert driven app, and control the thing entirely locally. 
 
 Some basics..
 
@@ -43,6 +41,7 @@ https://play.google.com/store/apps/details?id=pl.huczeq.rtspplayer&hl=en-US
 
 .. or search the apps for RTSP player, as there are a number of other options, including VLC for Android. 
 
+I am actually using these cameras with the Open Source CCTV monitoring suite called [ZoneMinder](https://zoneminder.com/).
 
 ![Here be penguins](images/Penguins.png)
 [Penguins](images/Penguins.png)
