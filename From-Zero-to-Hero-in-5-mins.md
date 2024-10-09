@@ -115,6 +115,7 @@ wlan0     Link encap:Ethernet  HWaddr 68:8F:C9:F0:F2:FF
           RX bytes:5154800 (4.9 MiB)  TX bytes:9546879 (9.1 MiB)
 ```
 
+Next use the vi editor to modify the camera's icfonfig.wlan0 file to set up your real WiFi config. 
 
 
 ```
