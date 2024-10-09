@@ -191,16 +191,19 @@ PROFILE_001, PROFILE_001, H264, 640, 360, 15, RTP-Multicast, rtsp://192.168.7.8:
 ```
 .. and that is it. Camera is completely pwned, and we didn't even have to take the lid off. 
 
-NOTE: It still attempts to ping some random Chinese ips, which it uses as a keepalive, and it may do other nefarious things, but you can poison its DNS to keep this kind of nonsense under control. I leave this as an exercise for the future. 
+NOTE: It still attempts to ping some random Chinese ips, which it uses as a keepalive, and it may do other nefarious things, but you can poison its DNS to keep this kind of nonsense under control. 
 
-Message me if you have any clever ideas about doing this on the camera itself. 
+You may even be able to get the camera to speak to one of your local servers and send alerts and/or video clips.
+I leave this as an exercise for the future. 
 
-I poison their DNS on my OpenWRT router by pointing their Host records to a dummy IP on my subnet like this.  
+Message me if you have any clever ideas about doing this. 
+
+I poison the dodgy DNS requests on my OpenWRT router by pointing their Host records to a dummy IP on my subnet like this.  
 
 ![image](https://github.com/user-attachments/assets/6e7e84db-6efa-42c0-a715-0ebe4a0c121e)
 
 
-The apollo binary tries to speak to these hosts.
+(The camera's **apollo** binary tries to speak to these hosts, there may be others, and the Android/Apple APP may speak to others too). 
 
 ```
 devpush-hapseemate.dayunlinks.cn
