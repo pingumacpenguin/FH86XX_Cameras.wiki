@@ -5,7 +5,9 @@ I am assuming you are running Linux on your PC or laptop for this hack.
 
 If not, you are on probably out of luck since this process relies on running shell scripts from your PC or laptop.  
 
-I'm also assuming you grabbed the shell scripts that are in the main repo, if not, grab them from the link below now. 
+I'm also assuming you grabbed the shell scripts that are in the main repo, if not, grab them from the link below now, as you will need them in order to hack the camera. 
+
+Make sure you remember to chmod your copies of the shell scripts +x so you can run them. 
 
 https://github.com/pingumacpenguin/FH86XX_Cameras/tree/main/scripts
 
