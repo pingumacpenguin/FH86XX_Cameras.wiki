@@ -1,3 +1,6 @@
+# This page describes the process of getting root, setting your own root password and generally messing with the camera's mind thereafter.
+ 
+
 I am assuming you are running Linux on your PC or laptop for this hack. 
 
 If not, you are on probably out of luck since this process relies on running shell scripts from your PC or laptop.  
