@@ -37,7 +37,9 @@ route -n
 ```
 This will show the router on the camera's subnet.
 
-In my case this is **192.168.55.1** 
+In this example case this default IP is **192.168.55.1** 
+
+Your IP may be different (but probably isn't). 
 
 The Router *is* the camera, so this is the IP we are going to attack. 
 
