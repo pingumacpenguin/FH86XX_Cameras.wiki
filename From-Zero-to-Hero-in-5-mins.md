@@ -157,6 +157,8 @@ You can now reboot the camera and you should see it re-appear on the network wit
 
 **NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access.**
 
+These cameras are inherently insecure. Don't use them for anything that needs to be truly secure, and don't expose them to the internet as they will are easily exploited.  
+
 The rtsp multicast stream(s) are on by default, example URL is below. 
 ```
 rtsp://admin:admin123456@[IP]:8554/profile0 # for full res (720p) and profile1 for lowres.
