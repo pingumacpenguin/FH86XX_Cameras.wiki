@@ -33,13 +33,25 @@ For example **CFETA-101444-TFXBZ**
 
 Connect to this SSID from your laptop or PC (with your alternative wifi card if you have one, but failing that just disconnect from your main WiFi and join the camera SSID) 
 
-Once you have an IP on the Camera WiFi.
+Once you have an IP on the Camera WiFi run this on your laptop or PC.
 ```
 route -n
+
+.. or .. 
+
+sudo route -n
+
 ```
 This will show the router on the camera's subnet.
 
-In this example case this default IP is **192.168.55.1** 
+```
+# route -n
+Kernel IP routing table
+Destination     Gateway         Genmask         Flags Metric Ref    Use Iface
+0.0.0.0         192.168.55.1     0.0.0.0         UG    600    0        0 wlp4s0
+```
+
+In the case of the cameras I have the default router/gateway IP is **192.168.55.1**  
 
 Your IP may be different (but probably isn't). 
 
