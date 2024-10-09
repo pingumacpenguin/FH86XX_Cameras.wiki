@@ -158,6 +158,20 @@ hangup.aac             upgrade.aac
 ```
 ![Main PCB](images/MainPCBCloseup1.jpg)
 
+Main PCB 
+
+Note: if your camera has a different layout but the same SOC, or some other related Fullhan SOC, the above tricks may work. 
+
+However if the board has some other SOC, you may be out of luck. 
+
+Note: There is an unpopulated header with pins marked R T and G. 
+
+This is almost certainly a UART, however I haven't tried attaching anything to this, yet. 
+
 ![PCB and Motors](images/MainPCBCloseupMotors1.jpg)
 
+The SOC controls two stepper motors, presumably with PWM. 
+
 ![PCB Side view](images/MainPCBSideView1.jpg)
+
+The image sensor is on the rear of the main PCB, with a separate PCB for the LEDs. 
