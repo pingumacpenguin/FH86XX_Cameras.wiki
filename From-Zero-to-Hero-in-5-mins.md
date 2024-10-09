@@ -155,7 +155,7 @@ echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/ap
 ```
 You can now reboot the camera and you should see it re-appear on the network with the new root password. 
 
-**NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access. **
+**NOTE: This password is just as insecure as the original, and is vulnerable to same the exploit we used to originally get access.**
 
 The rtsp multicast stream(s) are on by default, example URL is below. 
 ```
