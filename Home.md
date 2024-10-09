@@ -59,7 +59,7 @@ Pass: admin123456
 Port: 8554 (can depend based on device, try a port scan on yours)
 link: /profile0 (full 720p) or /profile1 (lowres) 
 
-[We have root!!!](root-exploit)
+[We have root!!!](From-Zero-to-Hero-in-5-mins)
 
 Some observations. 
 
