@@ -182,7 +182,7 @@ To prove ONVIF is working, connect your onvif client and make a few requests.
 
 There  is a simple test_onvif.sh script with the other bash scripts in the repo. 
 
-The script should return the result of an ovif <GetProfiles/> request.
+The script should return the result of an ovif < GetProfiles/ > request.
  
 It assumes you have curl and xmllint installed, so check and if necessary install those packages first.
 
