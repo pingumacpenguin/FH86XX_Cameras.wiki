@@ -186,10 +186,14 @@ The script should return the result of an ovif < GetProfiles/ > request.
  
 It assumes you have curl and xmllint installed, so check and if necessary install those packages first.
 
-You can run it as follows.  
+You can run it as shown in the examples below.  
 
 ```
-test_onvif.sh
+test_onvif.sh 
+```
+...or...
+```
+./test_onvif.sh 192.168.7.4 6688
 ```
 
 Typical output is as follows. 
