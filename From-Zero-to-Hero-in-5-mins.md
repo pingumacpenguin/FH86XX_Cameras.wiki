@@ -180,7 +180,144 @@ Run it as follows.
 ```
 To prove ONVIF is working, connect your onvif client and make a few requests. 
 
+There  is a simple test_onvif.sh script with the other bash scripts in the repo. 
+
+It assumes you have curl and xmllint installed, so check and if necessary install those packages first.
+
+You can run it as follows.  
+
+```
+test_onvif.sh
+```
+
+Typical output is as follows. 
+
+```
+
+<?xml version="1.0" encoding="UTF-8"?>
+<s:Envelope xmlns:s="http://www.w3.org/2003/05/soap-envelope" xmlns:e="http://www.w3.org/2003/05/soap-encoding" xmlns:wsa="http://www.w3.org/2005/08/addressing" xmlns:xs="http://www.w3.org/2001/XMLSchema" xmlns:xsi="http://www.w3.org/2001/XMLSchema-instance" xmlns:wsaw="http://www.w3.org/2006/05/addressing/wsdl" xmlns:wsnt="http://docs.oasis-open.org/wsn/b-2" xmlns:wstop="http://docs.oasis-open.org/wsn/t-1" xmlns:wsntw="http://docs.oasis-open.org/wsn/bw-2" xmlns:wsrf-rw="http://docs.oasis-open.org/wsrf/rw-2" xmlns:wsrf-r="http://docs.oasis-open.org/wsrf/r-2" xmlns:wsrf-bf="http://docs.oasis-open.org/wsrf/bf-2" xmlns:wsdl="http://schemas.xmlsoap.org/wsdl" xmlns:wsoap12="http://schemas.xmlsoap.org/wsdl/soap12" xmlns:http="http://schemas.xmlsoap.org/wsdl/http" xmlns:d="http://schemas.xmlsoap.org/ws/2005/04/discovery" xmlns:wsadis="http://schemas.xmlsoap.org/ws/2004/08/addressing" xmlns:tt="http://www.onvif.org/ver10/schema" xmlns:tns1="http://www.onvif.org/ver10/topics" xmlns:tds="http://www.onvif.org/ver10/device/wsdl" xmlns:trt="http://www.onvif.org/ver10/media/wsdl" xmlns:tev="http://www.onvif.org/ver10/events/wsdl" xmlns:timg="http://www.onvif.org/ver20/imaging/wsdl" xmlns:tst="http://www.onvif.org/ver10/storage/wsdl" xmlns:dn="http://www.onvif.org/ver10/network/wsdl" xmlns:tptz="http://www.onvif.org/ver20/ptz/wsdl" xmlns:tan="http://www.onvif.org/ver20/analytics/wsdl" xmlns:axt="http://www.onvif.org/ver20/analytics" xmlns:tmd="http://www.onvif.org/ver10/deviceIO/wsdl" xmlns:ter="http://www.onvif.org/ver10/error">
+  <s:Body>
+    <tds:GetCapabilitiesResponse>
+      <tds:Capabilities>
+        <tt:Analytics>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/analytics_service</tt:XAddr>
+          <tt:RuleSupport>true</tt:RuleSupport>
+          <tt:AnalyticsModuleSupport>true</tt:AnalyticsModuleSupport>
+        </tt:Analytics>
+        <tt:Device>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/device_service</tt:XAddr>
+          <tt:Network>
+            <tt:IPFilter>false</tt:IPFilter>
+            <tt:ZeroConfiguration>false</tt:ZeroConfiguration>
+            <tt:IPVersion6>false</tt:IPVersion6>
+            <tt:DynDNS>false</tt:DynDNS>
+            <tt:Extension>
+              <tt:Dot11Configuration>false</tt:Dot11Configuration>
+            </tt:Extension>
+          </tt:Network>
+          <tt:System>
+            <tt:DiscoveryResolve>false</tt:DiscoveryResolve>
+            <tt:DiscoveryBye>true</tt:DiscoveryBye>
+            <tt:RemoteDiscovery>false</tt:RemoteDiscovery>
+            <tt:SystemBackup>false</tt:SystemBackup>
+            <tt:SystemLogging>true</tt:SystemLogging>
+            <tt:FirmwareUpgrade>true</tt:FirmwareUpgrade>
+            <tt:SupportedVersions>
+              <tt:Major>17</tt:Major>
+              <tt:Minor>12</tt:Minor>
+            </tt:SupportedVersions>
+            <tt:SupportedVersions>
+              <tt:Major>2</tt:Major>
+              <tt:Minor>6</tt:Minor>
+            </tt:SupportedVersions>
+            <tt:SupportedVersions>
+              <tt:Major>2</tt:Major>
+              <tt:Minor>4</tt:Minor>
+            </tt:SupportedVersions>
+            <tt:SupportedVersions>
+              <tt:Major>2</tt:Major>
+              <tt:Minor>0</tt:Minor>
+            </tt:SupportedVersions>
+            <tt:Extension>
+              <tt:HttpFirmwareUpgrade>true</tt:HttpFirmwareUpgrade>
+              <tt:HttpSystemBackup>false</tt:HttpSystemBackup>
+              <tt:HttpSystemLogging>false</tt:HttpSystemLogging>
+              <tt:HttpSupportInformation>false</tt:HttpSupportInformation>
+            </tt:Extension>
+          </tt:System>
+          <tt:IO>
+            <tt:InputConnectors>0</tt:InputConnectors>
+            <tt:RelayOutputs>0</tt:RelayOutputs>
+            <tt:Extension>
+              <tt:Auxiliary>false</tt:Auxiliary>
+              <tt:Extension/>
+            </tt:Extension>
+          </tt:IO>
+          <tt:Security>
+            <tt:TLS1.1>false</tt:TLS1.1>
+            <tt:TLS1.2>false</tt:TLS1.2>
+            <tt:OnboardKeyGeneration>false</tt:OnboardKeyGeneration>
+            <tt:AccessPolicyConfig>false</tt:AccessPolicyConfig>
+            <tt:X.509Token>false</tt:X.509Token>
+            <tt:SAMLToken>false</tt:SAMLToken>
+            <tt:KerberosToken>false</tt:KerberosToken>
+            <tt:RELToken>false</tt:RELToken>
+            <tt:Extension>
+              <tt:TLS1.0>false</tt:TLS1.0>
+              <tt:Extension>
+                <tt:Dot1X>false</tt:Dot1X>
+                <tt:SupportedEAPMethod>0</tt:SupportedEAPMethod>
+                <tt:RemoteUserHandling>false</tt:RemoteUserHandling>
+              </tt:Extension>
+            </tt:Extension>
+          </tt:Security>
+        </tt:Device>
+        <tt:Events>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/event_service</tt:XAddr>
+          <tt:WSSubscriptionPolicySupport>true</tt:WSSubscriptionPolicySupport>
+          <tt:WSPullPointSupport>true</tt:WSPullPointSupport>
+          <tt:WSPausableSubscriptionManagerInterfaceSupport>false</tt:WSPausableSubscriptionManagerInterfaceSupport>
+        </tt:Events>
+        <tt:Imaging>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/image_service</tt:XAddr>
+        </tt:Imaging>
+        <tt:Media>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/media_service</tt:XAddr>
+          <tt:StreamingCapabilities>
+            <tt:RTPMulticast>false</tt:RTPMulticast>
+            <tt:RTP_TCP>true</tt:RTP_TCP>
+            <tt:RTP_RTSP_TCP>true</tt:RTP_RTSP_TCP>
+          </tt:StreamingCapabilities>
+          <tt:Extension>
+            <tt:ProfileCapabilities>
+              <tt:MaximumNumberOfProfiles>10</tt:MaximumNumberOfProfiles>
+            </tt:ProfileCapabilities>
+          </tt:Extension>
+        </tt:Media>
+        <tt:PTZ>
+          <tt:XAddr>http://192.168.7.4:6688/onvif/ptz_service</tt:XAddr>
+        </tt:PTZ>
+        <tt:Extension>
+          <tt:DeviceIO>
+            <tt:XAddr>http://192.168.7.4:6688/onvif/deviceIO_service</tt:XAddr>
+            <tt:VideoSources>1</tt:VideoSources>
+            <tt:VideoOutputs>0</tt:VideoOutputs>
+            <tt:AudioSources>1</tt:AudioSources>
+            <tt:AudioOutputs>1</tt:AudioOutputs>
+            <tt:RelayOutputs>0</tt:RelayOutputs>
+          </tt:DeviceIO>
+        </tt:Extension>
+      </tds:Capabilities>
+    </tds:GetCapabilitiesResponse>
+  </s:Body>
+</s:Envelope>
+```
+
+
+There are obviously more capable ways of controlling the camera, but it is up to you what you want to do with it. 
+
 For example if you are using [ZoneMinder](https://zoneminder.com/) it has a test perl script called zmonvif-probe 
+
 We can use this to check the camera for profiles.. example below. 
 ```
  zmonvif-probe.pl profiles http://192.168.7.8:6688/onvif/device_service 1.2 admin admin123456
