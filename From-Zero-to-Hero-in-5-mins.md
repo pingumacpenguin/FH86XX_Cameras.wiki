@@ -103,7 +103,7 @@ lo        Link encap:Local Loopback
           RX bytes:0 (0.0 B)  TX bytes:0 (0.0 B)
 
 wlan0     Link encap:Ethernet  HWaddr 68:8F:C9:F0:F2:FF  
-          inet addr:192.168.7.4  Bcast:192.168.7.255  Mask:255.255.255.0
+          inet addr:192.168.55.1  Bcast:192.168.55.255  Mask:255.255.255.0
           inet6 addr: fdc0:eea2:f5b8:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
           inet6 addr: fdd7:fbbf:f96c:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
           inet6 addr: fdd5:73a0:5a83:0:6a8f:c9ff:fef0:f2f5/64 Scope:Global
