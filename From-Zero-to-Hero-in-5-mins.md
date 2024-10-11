@@ -314,7 +314,20 @@ Typical output is as follows.
   </s:Body>
 </s:Envelope>
 ```
+This shows us amongst other things that the camera exposes the following servivces. 
 
+```
+<tt:XAddr>http://192.168.7.4:6688/onvif/analytics_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/deviceIO_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/device_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/event_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/image_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/media_service</tt:XAddr>
+<tt:XAddr>http://192.168.7.4:6688/onvif/ptz_service</tt:XAddr>
+```
+The exact capabilities of these services are curently unknown, so I'll leave this as an excersise for the reader to figure out.
+ 
+If I make significant progress on this myself, I'll document them here on the Wiki. 
 
 There are obviously more capable ways of controlling the camera, but it is up to you what you want to do with it. 
 
