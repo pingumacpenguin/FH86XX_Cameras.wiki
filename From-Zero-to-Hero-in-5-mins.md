@@ -136,8 +136,9 @@ reboot
 It should join your main wifi. Once it has booted up, set your own wifi back to the main one too. 
 
 
-Find the new camera's mac address and IP from your router's DHCP pool, unless you have an easier way to figure this out.  
-Set this as a reservation in the routers DHCP pool.
+Find the new camera's mac address and IP in your router's DHCP pool, unless you have an easier way to figure this out.
+  
+Set this as a **reservation** in your routers DHCP pool. That way the camera will always show up on the same address on your network. 
 
 For example if your camera shows up on 192.168.7.8 then set that as a reservation, then 
 
