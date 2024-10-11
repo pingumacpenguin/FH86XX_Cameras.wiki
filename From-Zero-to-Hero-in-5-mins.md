@@ -149,7 +149,10 @@ telnet to the camera again.
 
 Now we can permanently set the root password to root (or whatever you chose).
 
-Run this on the camera (NOTE: We are echoing user:password to the chpasswd command here. Be careful if you change any other password as stuff may break)
+Run this **on the camera** not on your PC or laptop.  
+
+(NOTE: We are echoing user:password to the chpasswd command **on the camera** here. Be careful if you change any other password or run it on the wrong machine as stuff may break).
+
 ```
 echo root:root | chpasswd; cp /etc/shadow /app/userdata/shadow; cd /app; /app/app_shadow.sh
 ```
